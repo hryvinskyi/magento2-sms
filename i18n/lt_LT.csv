@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Įveskite telefono numerį su šalies kodu, pavyzdžiui, +45 12 34 56 78."
+"General","Bendra"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Kaip pristatomos tekstinės žinutės. Žurnalo failas kiekvieną žinutę įrašo į var/log/sms.log ir nieko nesiunčia; gamybos režimu jis atmeta kiekvieną žinutę."
+"Log file (development only)","Žurnalo failas (tik kūrimui)"
+"Text Messages","Tekstinės žinutės"
+"Text messages cannot be sent right now.","Šiuo metu tekstinių žinučių išsiųsti negalima."
+"Transport","Siuntimo kanalas"

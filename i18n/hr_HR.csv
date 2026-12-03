@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Unesite telefonski broj s pozivnim brojem države, na primjer +45 12 34 56 78."
+"General","Općenito"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Način isporuke tekstualnih poruka. Datoteka zapisnika upisuje svaku poruku u var/log/sms.log i ništa ne šalje; u produkcijskom načinu rada odbija svaku poruku."
+"Log file (development only)","Datoteka zapisnika (samo za razvoj)"
+"Text Messages","Tekstualne poruke"
+"Text messages cannot be sent right now.","Tekstualne poruke trenutačno se ne mogu poslati."
+"Transport","Prijenos"

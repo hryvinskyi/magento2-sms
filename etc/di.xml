@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright (c) 2026. Volodymyr Hryvinskyi. All rights reserved.
+ * Author: Volodymyr Hryvinskyi <volodymyr@hryvinskyi.com>
+ * GitHub: https://github.com/hryvinskyi
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="Hryvinskyi\Sms\Api\Data\PhoneNumberInterface" type="Hryvinskyi\Sms\Model\PhoneNumber"/>
+    <preference for="Hryvinskyi\Sms\Api\Data\SmsMessageInterface" type="Hryvinskyi\Sms\Model\SmsMessage"/>
+    <preference for="Hryvinskyi\Sms\Api\PhoneNumberParserInterface" type="Hryvinskyi\Sms\Model\PhoneNumberParser"/>
+    <preference for="Hryvinskyi\Sms\Api\SmsMessageFactoryInterface"
+                type="Hryvinskyi\Sms\Model\SmsMessageFactoryAdapter"/>
+    <preference for="Hryvinskyi\Sms\Api\SmsSenderInterface" type="Hryvinskyi\Sms\Model\SmsSender"/>
+
+    <type name="Hryvinskyi\Sms\Model\TransportPool">
+        <arguments>
+            <!--
+            The transports, each item named by its transport's code. Another module adds a transport by adding an
+            item to this argument in its global etc/di.xml. An area di.xml (etc/frontend/di.xml, ...) that names this
+            argument replaces the whole list in that area instead of adding to it.
+            -->
+            <argument name="transports" xsi:type="array">
+                <item name="log" xsi:type="object">Hryvinskyi\Sms\Model\Transport\LogTransport</item>
+            </argument>
+        </arguments>
+    </type>
+
+    <!-- The log transport's file: var/log/sms.log -->
+    <virtualType name="Hryvinskyi\Sms\Model\Log\Handler" type="Magento\Framework\Logger\Handler\Base">
+        <arguments>
+            <argument name="filesystem" xsi:type="object">Magento\Framework\Filesystem\Driver\File</argument>
+            <argument name="fileName" xsi:type="string">/var/log/sms.log</argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="Hryvinskyi\Sms\Model\Log\Logger" type="Magento\Framework\Logger\Monolog">
+        <arguments>
+            <argument name="name" xsi:type="string">HryvinskyiSms</argument>
+            <argument name="handlers" xsi:type="array">
+                <item name="file" xsi:type="object">Hryvinskyi\Sms\Model\Log\Handler</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <type name="Hryvinskyi\Sms\Model\Transport\LogTransport">
+        <arguments>
+            <argument name="logger" xsi:type="object">Hryvinskyi\Sms\Model\Log\Logger</argument>
+        </arguments>
+    </type>
+</config>

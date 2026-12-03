@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Daħħal in-numru tat-telefon bil-kodiċi tal-pajjiż, pereżempju +45 12 34 56 78."
+"General","Ġenerali"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Kif jintbagħtu l-messaġġi tat-test. Il-fajl tal-log jikteb kull messaġġ f'var/log/sms.log u ma jibgħat xejn; fil-mod tal-produzzjoni jirrifjuta kull messaġġ."
+"Log file (development only)","Fajl tal-log (għall-iżvilupp biss)"
+"Text Messages","Messaġġi tat-test"
+"Text messages cannot be sent right now.","Il-messaġġi tat-test ma jistgħux jintbagħtu bħalissa."
+"Transport","Trasport"

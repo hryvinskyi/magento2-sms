@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Cuir isteach an uimhir ghutháin lena cód tíre, mar shampla +45 12 34 56 78."
+"General","Ginearálta"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Conas a seachadtar téacsteachtaireachtaí. Scríobhann an comhad logála gach teachtaireacht chuig var/log/sms.log agus ní sheolann sé aon rud; i mód táirgeachta diúltaíonn sé do gach teachtaireacht."
+"Log file (development only)","Comhad logála (forbairt amháin)"
+"Text Messages","Téacsteachtaireachtaí"
+"Text messages cannot be sent right now.","Ní féidir téacsteachtaireachtaí a sheoladh faoi láthair."
+"Transport","Modh seachadta"

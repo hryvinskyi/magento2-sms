@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Εισαγάγετε τον αριθμό τηλεφώνου με τον κωδικό χώρας, για παράδειγμα +45 12 34 56 78."
+"General","Γενικά"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Πώς παραδίδονται τα μηνύματα SMS. Το αρχείο καταγραφής γράφει κάθε μήνυμα στο var/log/sms.log και δεν στέλνει τίποτα· στη λειτουργία παραγωγής απορρίπτει κάθε μήνυμα."
+"Log file (development only)","Αρχείο καταγραφής (μόνο για ανάπτυξη)"
+"Text Messages","Μηνύματα SMS"
+"Text messages cannot be sent right now.","Δεν είναι δυνατή η αποστολή μηνυμάτων SMS αυτήν τη στιγμή."
+"Transport","Τρόπος παράδοσης"

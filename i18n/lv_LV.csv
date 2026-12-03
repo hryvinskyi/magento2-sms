@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Ievadiet tālruņa numuru ar valsts kodu, piemēram, +45 12 34 56 78."
+"General","Vispārīgi"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Kā tiek piegādātas īsziņas. Žurnāla fails ieraksta katru ziņu failā var/log/sms.log un neko nesūta; ražošanas režīmā tas noraida katru ziņu."
+"Log file (development only)","Žurnāla fails (tikai izstrādei)"
+"Text Messages","Īsziņas"
+"Text messages cannot be sent right now.","Īsziņas pašlaik nevar nosūtīt."
+"Transport","Sūtīšanas kanāls"

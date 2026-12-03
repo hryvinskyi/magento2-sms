@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Indtast telefonnummeret med landekode, for eksempel +45 12 34 56 78."
+"General","Generelt"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Sådan leveres sms-beskeder. Logfilen skriver hver besked til var/log/sms.log og sender intet; i produktionstilstand afviser den alle beskeder."
+"Log file (development only)","Logfil (kun til udvikling)"
+"Text Messages","Sms-beskeder"
+"Text messages cannot be sent right now.","Sms-beskeder kan ikke sendes lige nu."
+"Transport","Leveringsmetode"

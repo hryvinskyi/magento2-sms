@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright (c) 2026. Volodymyr Hryvinskyi. All rights reserved.
+ * Author: Volodymyr Hryvinskyi <volodymyr@hryvinskyi.com>
+ * GitHub: https://github.com/hryvinskyi
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="sms" translate="label" sortOrder="900" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Text Messages</label>
+            <tab>general</tab>
+            <resource>Hryvinskyi_Sms::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1"
+                   showInStore="1">
+                <label>General</label>
+                <field id="transport" translate="label comment" type="select" sortOrder="10" showInDefault="1"
+                       showInWebsite="1" showInStore="1">
+                    <label>Transport</label>
+                    <comment>How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; it works only in developer mode and refuses every message in default and production mode.</comment>
+                    <source_model>Hryvinskyi\Sms\Model\Config\Source\Transports</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

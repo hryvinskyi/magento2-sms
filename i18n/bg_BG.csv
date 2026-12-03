@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Въведете телефонния номер с код на държавата, например +45 12 34 56 78."
+"General","Общи"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Как се доставят текстовите съобщения. Файлът с дневник записва всяко съобщение във var/log/sms.log и не изпраща нищо; в производствен режим отказва всички съобщения."
+"Log file (development only)","Файл с дневник (само за разработка)"
+"Text Messages","Текстови съобщения"
+"Text messages cannot be sent right now.","В момента не могат да се изпращат текстови съобщения."
+"Transport","Канал за доставка"

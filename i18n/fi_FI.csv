@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Anna puhelinnumero maatunnuksen kanssa, esimerkiksi +45 12 34 56 78."
+"General","Yleiset"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Miten tekstiviestit toimitetaan. Lokitiedosto kirjoittaa jokaisen viestin tiedostoon var/log/sms.log eikä lähetä mitään; tuotantotilassa se hylkää kaikki viestit."
+"Log file (development only)","Lokitiedosto (vain kehitykseen)"
+"Text Messages","Tekstiviestit"
+"Text messages cannot be sent right now.","Tekstiviestejä ei voi lähettää juuri nyt."
+"Transport","Siirtotapa"

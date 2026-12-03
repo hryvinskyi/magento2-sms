@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Zadejte telefonní číslo s předvolbou země, například +45 12 34 56 78."
+"General","Obecné"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Jak se doručují textové zprávy. Soubor protokolu zapisuje každou zprávu do var/log/sms.log a nic neodesílá; v produkčním režimu odmítne každou zprávu."
+"Log file (development only)","Soubor protokolu (pouze pro vývoj)"
+"Text Messages","Textové zprávy"
+"Text messages cannot be sent right now.","Textové zprávy se nyní nedají odeslat."
+"Transport","Způsob doručení"

@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Sisestage telefoninumber koos riigikoodiga, näiteks +45 12 34 56 78."
+"General","Üldine"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Kuidas tekstisõnumeid edastatakse. Logifail kirjutab iga sõnumi faili var/log/sms.log ega saada midagi; tootmisrežiimis keeldub see kõigist sõnumitest."
+"Log file (development only)","Logifail (ainult arenduseks)"
+"Text Messages","Tekstisõnumid"
+"Text messages cannot be sent right now.","Tekstisõnumeid ei saa praegu saata."
+"Transport","Edastus"

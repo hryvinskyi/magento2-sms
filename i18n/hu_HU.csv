@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Adja meg a telefonszámot az országhívó számmal, például +45 12 34 56 78."
+"General","Általános"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","A szöveges üzenetek kézbesítésének módja. A naplófájl minden üzenetet a var/log/sms.log fájlba ír, és semmit sem küld el; éles üzemmódban minden üzenetet elutasít."
+"Log file (development only)","Naplófájl (csak fejlesztéshez)"
+"Text Messages","Szöveges üzenetek"
+"Text messages cannot be sent right now.","A szöveges üzenetek küldése jelenleg nem lehetséges."
+"Transport","Küldési csatorna"

@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Voer het telefoonnummer in met landcode, bijvoorbeeld +45 12 34 56 78."
+"General","Algemeen"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Hoe sms-berichten worden bezorgd. Het logbestand schrijft elk bericht naar var/log/sms.log en verzendt niets; in productiemodus weigert het elk bericht."
+"Log file (development only)","Logbestand (alleen voor ontwikkeling)"
+"Text Messages","Sms-berichten"
+"Text messages cannot be sent right now.","Sms-berichten kunnen op dit moment niet worden verzonden."
+"Transport","Transport"

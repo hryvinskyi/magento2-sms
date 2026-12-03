@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Introduza o número de telefone com o indicativo do país, por exemplo +45 12 34 56 78."
+"General","Geral"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Como as mensagens de texto são entregues. O ficheiro de registo escreve cada mensagem em var/log/sms.log e não envia nada; em modo de produção recusa todas as mensagens."
+"Log file (development only)","Ficheiro de registo (apenas para desenvolvimento)"
+"Text Messages","Mensagens de texto"
+"Text messages cannot be sent right now.","Não é possível enviar mensagens de texto neste momento."
+"Transport","Transporte"

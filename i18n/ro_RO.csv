@@ -1,0 +1,7 @@
+"Enter the phone number with its country code, for example +45 12 34 56 78.","Introduceți numărul de telefon cu prefixul țării, de exemplu +45 12 34 56 78."
+"General","General"
+"How text messages are delivered. The log file writes each message to var/log/sms.log and sends nothing; in production mode it refuses every message.","Modul în care sunt livrate mesajele text. Fișierul jurnal scrie fiecare mesaj în var/log/sms.log și nu trimite nimic; în modul de producție respinge toate mesajele."
+"Log file (development only)","Fișier jurnal (doar pentru dezvoltare)"
+"Text Messages","Mesaje text"
+"Text messages cannot be sent right now.","Mesajele text nu pot fi trimise momentan."
+"Transport","Transport"
